@@ -11,7 +11,6 @@ def charger_cle_gemini(cle_gemini):
     else:
         print("La clé Gemini est définie dans les variables d'environnement")
         return cle_gemini
-
     
 
 print(charger_cle_gemini("GEMINI-API-KEY"))
