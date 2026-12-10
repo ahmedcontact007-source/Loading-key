@@ -1,0 +1,46 @@
+{
+  "id": "chatcmpl-9b85dfb2-5ee3-471c-b198-796976e68594",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Bonjour ! Oui, ça va bien, merci 😊 Et vous ? Comment puis-je vous aider aujourd’hui ?",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null,
+        "reasoning_content": "I'll respond in French likely. User says \"bonjour cava?\"\n          means Bonjour, ça va ? I'll respond courteously. Should have no identity unless needed. Could say \"Bonjour ! Oui, ça va bien, merci 😊 Et vous ?\" But AI no feelings? It's okay conventional. Perhaps \"Bonjour ! Ça va, merci 😊 Et vous, comment puis-je vous aider aujourd’hui ?\" Keep concise. I am Kimi but no need. Perhaps say \"Bonjour ! Oui, ça va bien, merci. Et vous ?\" Since asked cava. I should use French. Respond only."
+      }
+    }
+  ],
+  "created": 1796935238,
+  "model": "moonshotai/kimi-k3.1-pro",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": null,
+  "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 90,
+    "total_tokens": 280,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 153,
+      "rejected_prediction_tokens": null,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  }
+}
