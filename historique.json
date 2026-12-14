@@ -1,0 +1,26 @@
+[
+    {
+        "role": "user",
+        "content": "Bonjour"
+    },
+    {
+        "role": "assistant",
+        "content": "Bonjour ! Comment puis-je vous aider ?"
+    },
+    {
+        "role": "user",
+        "content": "qsq vous proposez?"
+    },
+    {
+        "role": "assistant",
+        "content": "Bonjour ! Bien sûr, je peux vous proposer plusieurs choses selon votre besoin. Voici un aperçu de mes capacités :\n\n- **Rédaction** : rédiger un email, un texte, un résumé, une histoire, ou un poème.\n- **Code** : écrire du code, déboguer, expliquer un algorithme ou un concept technique.\n- **Apprentissage** : expliquer un sujet complexe, créer un quiz, préparer un plan de révision.\n- **Idées** : brainstormer des projets, des noms, des solutions créatives ou des suggestions de thèmes.\n- **Analyse** : analyser un texte, comparer des options, ou résumer des informations.\n- **Traduction** : traduire entre plusieurs langues.\n- **Planification** : créer un planning, un itinéraire de voyage, ou une liste de tâches.\n\nDites-moi ce qui vous intéresse, ou posez-moi une question précise ! 😊"
+    },
+    {
+        "role": "user",
+        "content": "est ce que vous vous rappelez d'aujourd'hui"
+    },
+    {
+        "role": "assistant",
+        "content": "Oui, bien sûr !\n\nAujourd'hui, on est le **lundi 14 décembre 2026**.\n\nEt je me rappelle de notre conversation d'aujourd'hui : vous m'avez d'abord dit bonjour, puis vous m'avez demandé ce que je pouvais vous proposer.\n\nC'est bien ça que vous vouliez savoir ?"
+    }
+]
