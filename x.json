@@ -1,0 +1,103 @@
+{
+    "id": "gen-1797363491-LOGw4V6gIHk0nwUNl1Lw",
+    "access_programs": null,
+    "created_at": 1797363491.0,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "object": "response",
+    "output": [
+        {
+            "id": "rs_tmp_yz7s8cihs0d",
+            "summary": [],
+            "type": "reasoning",
+            "content": [
+                {
+                    "text": "The user said \"salut\", which is French for \"hi\" or \"hello\".\nI should respond in French.",
+                    "type": "reasoning_text"
+                }
+            ],
+            "encrypted_content": null,
+            "status": "completed"
+        },
+        {
+            "id": "msg_tmp_7uszmw45l24",
+            "content": [
+                {
+                    "annotations": [],
+                    "text": "Salut ! Comment puis-je t'aider aujourd'hui ? 😊",
+                    "type": "output_text",
+                    "logprobs": []
+                }
+            ],
+            "role": "assistant",
+            "status": "completed",
+            "type": "message",
+            "phase": null
+        }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 0.1,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "completed_at": 1797363492.0,
+    "conversation": null,
+    "image": null,
+    "input_transformations": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "moderation": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_diagnostics": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "prompt_cache_retention": null,
+    "reasoning": {
+        "context": null,
+        "effort": "high",
+        "generate_summary": null,
+        "mode": null,
+        "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "auto",
+    "status": "completed",
+    "text": {
+        "format": {
+            "type": "text"
+        },
+        "verbosity": null
+    },
+    "tool_usage": null,
+    "top_logprobs": 0,
+    "truncation": "disabled",
+    "usage": {
+        "input_tokens": 19,
+        "input_tokens_details": {
+            "cache_write_tokens": null,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": null
+        },
+        "output_tokens": 41,
+        "output_tokens_details": {
+            "reasoning_tokens": 24
+        },
+        "total_tokens": 60,
+        "cost": 0,
+        "is_byok": false,
+        "cost_details": {
+            "upstream_inference_cost": 0,
+            "upstream_inference_input_cost": 0,
+            "upstream_inference_output_cost": 0
+        }
+    },
+    "user": null,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "store": false
+}

@@ -19,4 +19,5 @@ output_path = Path(__file__).with_name("response.json")
 with output_path.open("w", encoding="utf-8") as f:
     json.dump(response.model_dump(mode="json"), f, indent=2, ensure_ascii=False)
 
-print(response)
+print(response.output[1].content[0].text)
+print(response.output_text)

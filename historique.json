@@ -22,5 +22,13 @@
     {
         "role": "assistant",
         "content": "Oui, bien sûr !\n\nAujourd'hui, on est le **lundi 14 décembre 2026**.\n\nEt je me rappelle de notre conversation d'aujourd'hui : vous m'avez d'abord dit bonjour, puis vous m'avez demandé ce que je pouvais vous proposer.\n\nC'est bien ça que vous vouliez savoir ?"
+    },
+    {
+        "role": "user",
+        "content": "Est ce que vous etes sur"
+    },
+    {
+        "role": "assistant",
+        "content": "Je ne suis pas sûr de votre question complète ! 😊\n\nPourriez-vous préciser où ou comment je devrais être ?\n\nPar exemple :\n- **Sur le web** ? Je suis disponible en ligne à tout moment.\n- Sur une plateforme spécifique ?\n- Ou peut-être vouliez-vous dire quelque chose d'autre ?\n\nN'hésitez pas à reformuler, je serai ravi de vous aider !"
     }
 ]
